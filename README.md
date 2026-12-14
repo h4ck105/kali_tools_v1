@@ -1,5 +1,7 @@
 # KALI TOOLS v1
 
+![KALI TOOLS v1 terminal menu](1000086319.jpg)
+
 A multi-functional Kali Linux utility for network scanning, DNS/recon lookups, and Tor routing in authorized lab environments.
 
 ## Installation & Usage
